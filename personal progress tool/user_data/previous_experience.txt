@@ -1,0 +1,13 @@
+athleticism, 0
+intelligence, 0
+social, 0
+endurance, 0
+vitality, 0
+creativity, 0
+job, 0
+writing, 0
+cooking, 0
+chores, 0
+money, 0
+date, 2025-09-14 18:28:18.115390
+name, Marissa
